@@ -211,7 +211,7 @@ nav a.active{
     margin-top: 90px;
     padding: 80px 10%;
     text-align: center;
-    background: linear-gradient(135deg, #0A1F44, #16366d);
+    background: #0A1F44;
     color: white;
 }
 
@@ -266,7 +266,7 @@ nav a.active{
 }
 
 .about-content p{
-    color: #555;
+    color: #222;
     line-height: 1.9;
     margin-bottom: 20px;
     text-align: justify;
@@ -296,7 +296,7 @@ nav a.active{
 /* Personal Information */
 .personal-info{
     padding: 100px 10%;
-    background: #f7f9fc;
+    background: #f5f7fa;
 }
 
 .personal-info h2{
@@ -337,7 +337,7 @@ nav a.active{
 }
 
 .info-card p{
-    color: #666;
+    color: #222;
 }
 
 /* Journey Section */
@@ -423,7 +423,7 @@ footer p{
 
 .skills-container{
     padding:80px 10%;
-    background:#f8f9fc;
+    background:#f5f7fa;
 }
 
 .skill-category{
