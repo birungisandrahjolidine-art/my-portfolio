@@ -34,6 +34,10 @@ header {
     color: #0A1F44;
 }
 
+.logo span {
+    color: #FF8C00;
+}
+
 nav a {
     text-decoration: none;
     margin-left: 30px;
@@ -144,6 +148,28 @@ footer {
 
 @media (max-width: 768px) {
 
+    header {
+        position: static;
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
     .education-section {
         padding: 60px 5%;
     }
@@ -154,10 +180,13 @@ footer {
 
     .education-card {
         flex-direction: column;
+        align-items: flex-start;
     }
 
     .education-icon {
         min-width: 60px;
+        width: 60px;
+        height: 60px;
     }
 
 }
