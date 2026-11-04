@@ -176,6 +176,10 @@ body {
     background: #0A1F44;
 }
 
+.project-image.school {
+    background: linear-gradient(135deg, #0A1F44 0%, #1B3A6B 100%);
+}
+
 
 /* =========================
    PROJECT CONTENT
